@@ -1,0 +1,424 @@
+{
+  "photos": [
+    {
+      "id": "FR_001",
+      "cat": "events",
+      "title": "Green-lit headline act",
+      "src": "images/p61.jpg",
+      "ar": "1200 / 1600",
+      "dev": "Video frame grab",
+      "iso": "",
+      "ss": "",
+      "f": "",
+      "date": ""
+    },
+    {
+      "id": "FR_002",
+      "cat": "events",
+      "title": "Rapper, black & white",
+      "src": "images/p52.jpg",
+      "ar": "900 / 1600",
+      "dev": "Moto Edge 50 Neo",
+      "iso": "ISO 380",
+      "ss": "1/100",
+      "f": "f/2",
+      "date": "28 MAR 2025 · 23:06"
+    },
+    {
+      "id": "FR_003",
+      "cat": "events",
+      "title": "Garba night",
+      "src": "images/p53.jpg",
+      "ar": "1200 / 1600",
+      "dev": "Moto Edge 50 Neo",
+      "iso": "ISO 435",
+      "ss": "1/50",
+      "f": "f/1.8",
+      "date": "01 OCT 2025 · 00:38"
+    },
+    {
+      "id": "FR_004",
+      "cat": "events",
+      "title": "Talk on the auditorium stage",
+      "src": "images/p51.jpg",
+      "ar": "1200 / 1600",
+      "dev": "iPhone 14",
+      "iso": "ISO 400",
+      "ss": "1/33",
+      "f": "f/1.5",
+      "date": "25 JUL 2026 · 14:12"
+    },
+    {
+      "id": "FR_005",
+      "cat": "events",
+      "title": "Ganesh procession",
+      "src": "images/p10.jpg",
+      "ar": "900 / 1600",
+      "dev": "Moto Edge 50 Neo",
+      "iso": "ISO 100",
+      "ss": "1/208",
+      "f": "f/2",
+      "date": "27 AUG 2025 · 15:58"
+    },
+    {
+      "id": "FR_006",
+      "cat": "events",
+      "title": "Devotees with the idol",
+      "src": "images/p11.jpg",
+      "ar": "900 / 1600",
+      "dev": "Moto Edge 50 Neo",
+      "iso": "ISO 100",
+      "ss": "1/161",
+      "f": "f/2",
+      "date": "27 AUG 2025 · 16:55"
+    },
+    {
+      "id": "FR_007",
+      "cat": "portraits",
+      "title": "Leaning on the railing",
+      "src": "images/p36.jpg",
+      "ar": "1200 / 1600",
+      "dev": "Moto Edge 50 Neo",
+      "iso": "ISO 1591",
+      "ss": "1/33",
+      "f": "f/2",
+      "date": "19 OCT 2026 · 21:21"
+    },
+    {
+      "id": "FR_008",
+      "cat": "portraits",
+      "title": "Saree in daylight",
+      "src": "images/p39.jpg",
+      "ar": "1200 / 1600",
+      "dev": "Moto Edge 50 Neo",
+      "iso": "ISO 100",
+      "ss": "1/456",
+      "f": "f/2",
+      "date": "11 NOV 2026 · 12:06"
+    },
+    {
+      "id": "FR_009",
+      "cat": "portraits",
+      "title": "Through glass and leaves",
+      "src": "images/p33.jpg",
+      "ar": "1200 / 1600",
+      "dev": "Moto Edge 50 Neo",
+      "iso": "ISO 1403",
+      "ss": "1/33",
+      "f": "f/2",
+      "date": "16 OCT 2026 · 20:47"
+    },
+    {
+      "id": "FR_010",
+      "cat": "portraits",
+      "title": "Silhouette",
+      "src": "images/p54.jpg",
+      "ar": "1098 / 1600",
+      "dev": "Moto Edge 50 Neo",
+      "iso": "ISO 3793",
+      "ss": "1/25",
+      "f": "f/1.8",
+      "date": "14 OCT 2025 · 17:53"
+    },
+    {
+      "id": "FR_011",
+      "cat": "portraits",
+      "title": "Yellow hoodie",
+      "src": "images/p15.jpg",
+      "ar": "1200 / 1600",
+      "dev": "Moto Edge 50 Neo",
+      "iso": "ISO 3721",
+      "ss": "1/25",
+      "f": "f/2",
+      "date": "31 DEC 2025 · 23:01"
+    },
+    {
+      "id": "FR_012",
+      "cat": "portraits",
+      "title": "Waiting by the wall",
+      "src": "images/p25.jpg",
+      "ar": "1200 / 1600",
+      "dev": "Moto Edge 50 Neo",
+      "iso": "ISO 100",
+      "ss": "1/208",
+      "f": "f/2",
+      "date": "08 MAY 2026 · 16:42"
+    },
+    {
+      "id": "FR_013",
+      "cat": "portraits",
+      "title": "Looking away",
+      "src": "images/p32.jpg",
+      "ar": "1200 / 1600",
+      "dev": "Moto Edge 50 Neo",
+      "iso": "ISO 2181",
+      "ss": "1/33",
+      "f": "f/2",
+      "date": "16 OCT 2026 · 20:18"
+    },
+    {
+      "id": "FR_014",
+      "cat": "portraits",
+      "title": "Holding a flower",
+      "src": "images/p40.jpg",
+      "ar": "1200 / 1600",
+      "dev": "Moto Edge 50 Neo",
+      "iso": "ISO 100",
+      "ss": "1/557",
+      "f": "f/2",
+      "date": "11 NOV 2026 · 12:07"
+    },
+    {
+      "id": "FR_015",
+      "cat": "campus",
+      "title": "Mac lab, mid-session",
+      "src": "images/p59.jpg",
+      "ar": "1200 / 1600",
+      "dev": "iPhone 14 Pro Max",
+      "iso": "ISO 125",
+      "ss": "1/100",
+      "f": "f/1.8",
+      "date": "21 JUL 2026 · 14:39"
+    },
+    {
+      "id": "FR_016",
+      "cat": "campus",
+      "title": "Walking the campus path",
+      "src": "images/p08.jpg",
+      "ar": "900 / 1600",
+      "dev": "Moto Edge 50 Neo",
+      "iso": "ISO 100",
+      "ss": "1/1080",
+      "f": "f/2",
+      "date": "20 JUN 2025 · 12:50"
+    },
+    {
+      "id": "FR_017",
+      "cat": "campus",
+      "title": "Blossoms by the hostel",
+      "src": "images/p56.jpg",
+      "ar": "1200 / 1600",
+      "dev": "Moto Edge 50 Neo",
+      "iso": "ISO 104",
+      "ss": "1/8789",
+      "f": "f/1.8",
+      "date": "02 JAN 2026 · 14:33"
+    },
+    {
+      "id": "FR_018",
+      "cat": "campus",
+      "title": "Red-brick block",
+      "src": "images/p23.jpg",
+      "ar": "1200 / 1600",
+      "dev": "Moto Edge 50 Neo",
+      "iso": "ISO 106",
+      "ss": "1/5702",
+      "f": "f/1.8",
+      "date": "21 APR 2026 · 16:27"
+    },
+    {
+      "id": "FR_019",
+      "cat": "campus",
+      "title": "Clock tower",
+      "src": "images/p09.jpg",
+      "ar": "900 / 1600",
+      "dev": "Moto Edge 50 Neo",
+      "iso": "ISO 100",
+      "ss": "1/377",
+      "f": "f/1.8",
+      "date": "27 JUN 2025 · 18:54"
+    },
+    {
+      "id": "FR_020",
+      "cat": "campus",
+      "title": "Ganesha in the garden",
+      "src": "images/p58.jpg",
+      "ar": "1301 / 1600",
+      "dev": "Moto Edge 50 Neo",
+      "iso": "ISO 100",
+      "ss": "1/864",
+      "f": "f/2",
+      "date": "22 NOV 2026 · 10:42"
+    },
+    {
+      "id": "FR_021",
+      "cat": "heritage",
+      "title": "Palace dome",
+      "src": "images/p27.jpg",
+      "ar": "900 / 1600",
+      "dev": "Moto Edge 50 Neo",
+      "iso": "ISO 103",
+      "ss": "1/3342",
+      "f": "f/1.8",
+      "date": "26 JUL 2026 · 14:00"
+    },
+    {
+      "id": "FR_022",
+      "cat": "heritage",
+      "title": "Palace facade",
+      "src": "images/p28.jpg",
+      "ar": "900 / 1600",
+      "dev": "Moto Edge 50 Neo",
+      "iso": "ISO 101",
+      "ss": "1/2930",
+      "f": "f/1.8",
+      "date": "26 JUL 2026 · 14:00"
+    },
+    {
+      "id": "FR_023",
+      "cat": "heritage",
+      "title": "Palace wing, low angle",
+      "src": "images/p29.jpg",
+      "ar": "900 / 1600",
+      "dev": "Moto Edge 50 Neo",
+      "iso": "ISO 100",
+      "ss": "1/3462",
+      "f": "f/1.8",
+      "date": "26 JUL 2026 · 14:40"
+    },
+    {
+      "id": "FR_024",
+      "cat": "heritage",
+      "title": "Temple at dusk",
+      "src": "images/p12.jpg",
+      "ar": "1200 / 1600",
+      "dev": "Moto Edge 50 Neo",
+      "iso": "ISO 210",
+      "ss": "1/100",
+      "f": "f/1.8",
+      "date": "02 OCT 2025 · 06:25"
+    },
+    {
+      "id": "FR_025",
+      "cat": "nature",
+      "title": "Fire sky over the skyline",
+      "src": "images/p14.jpg",
+      "ar": "1200 / 1600",
+      "dev": "Moto Edge 50 Neo",
+      "iso": "ISO 100",
+      "ss": "1/103",
+      "f": "f/1.8",
+      "date": "22 DEC 2025 · 07:01"
+    },
+    {
+      "id": "FR_026",
+      "cat": "nature",
+      "title": "Flowers in a beam of light",
+      "src": "images/p44.jpg",
+      "ar": "900 / 1600",
+      "dev": "Retouched edit",
+      "iso": "",
+      "ss": "",
+      "f": "",
+      "date": ""
+    },
+    {
+      "id": "FR_027",
+      "cat": "nature",
+      "title": "Sun through palms",
+      "src": "images/p02.jpg",
+      "ar": "900 / 1600",
+      "dev": "Moto Edge 50 Neo",
+      "iso": "ISO 100",
+      "ss": "1/1393",
+      "f": "f/1.8",
+      "date": "28 MAY 2025 · 17:56"
+    },
+    {
+      "id": "FR_028",
+      "cat": "nature",
+      "title": "Birds at dusk",
+      "src": "images/p57.jpg",
+      "ar": "1074 / 1600",
+      "dev": "Moto Edge 50 Neo",
+      "iso": "ISO 261",
+      "ss": "1/100",
+      "f": "f/2",
+      "date": "16 MAR 2026 · 18:58"
+    },
+    {
+      "id": "FR_029",
+      "cat": "nature",
+      "title": "Sunset over the hills",
+      "src": "images/p13.jpg",
+      "ar": "1200 / 1600",
+      "dev": "Moto Edge 50 Neo",
+      "iso": "ISO 100",
+      "ss": "1/196",
+      "f": "f/1.8",
+      "date": "02 OCT 2025 · 06:32"
+    },
+    {
+      "id": "FR_030",
+      "cat": "nature",
+      "title": "Tulsi silhouette",
+      "src": "images/p04.jpg",
+      "ar": "900 / 1600",
+      "dev": "Moto Edge 50 Neo",
+      "iso": "ISO 101",
+      "ss": "1/592",
+      "f": "f/1.8",
+      "date": "28 MAY 2025 · 18:11"
+    }
+  ],
+  "story": [
+    {
+      "title": "Decor goes up on the grounds",
+      "src": "images/p16.jpg",
+      "time": "28 JAN 2026 · 14:50",
+      "exif": "ISO 102 · 1/2077 · f/1.8"
+    },
+    {
+      "title": "The stage lights up",
+      "src": "images/p17.jpg",
+      "time": "28 JAN 2026 · 20:54",
+      "exif": "ISO 234 · 1/100 · f/2"
+    },
+    {
+      "title": "Confetti over the crowd",
+      "src": "images/p18.jpg",
+      "time": "28 JAN 2026 · 22:03",
+      "exif": "ISO 132 · 1/100 · f/2"
+    },
+    {
+      "title": "Beams over a packed ground",
+      "src": "images/p20.jpg",
+      "time": "28 JAN 2026 · 23:22",
+      "exif": "ISO 464 · 1/100 · f/1.8"
+    },
+    {
+      "title": "Night two, the full stage",
+      "src": "images/p21.jpg",
+      "time": "29 JAN 2026 · 20:11",
+      "exif": "ISO 100 · 1/116 · f/1.8"
+    },
+    {
+      "title": "Blue-lit set",
+      "src": "images/p22.jpg",
+      "time": "29 JAN 2026 · 21:32",
+      "exif": "ISO 119 · 1/100 · f/2"
+    }
+  ],
+  "hero": [
+    {
+      "src": "images/p17.jpg",
+      "exif": "ISO 234   1/100   f/2",
+      "dev": "Moto Edge 50 Neo"
+    },
+    {
+      "src": "images/p14.jpg",
+      "exif": "ISO 100   1/103   f/1.8",
+      "dev": "Moto Edge 50 Neo"
+    },
+    {
+      "src": "images/p27.jpg",
+      "exif": "ISO 103   1/3342   f/1.8",
+      "dev": "Moto Edge 50 Neo"
+    },
+    {
+      "src": "images/p44.jpg",
+      "exif": "LIGHT STUDY",
+      "dev": "Retouched edit"
+    }
+  ]
+}
